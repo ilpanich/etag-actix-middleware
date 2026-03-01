@@ -17,7 +17,7 @@ crate-type = ["cdylib", "rlib"]
 [dependencies]
 actix-web = "4.11.0"
 base64 = "0.22.1"
-futures-util = "0.3.31"
+futures-util = "0.3.32"
 xxhash-rust = { version = "0.8.15", features = ["xxh3"] }
 
 [profile.release]
