@@ -15,10 +15,13 @@ readme = "README.md"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-actix-web = "4.11.0"
+actix-web = { version = "4.11.0", default-features = false }
 base64 = "0.22.1"
 futures-util = "0.3.31"
 xxhash-rust = { version = "0.8.15", features = ["xxh3"] }
+
+[dev-dependencies]
+actix-web = { version = "4.11.0", default-features = false, features = ["macros"] }
 
 [profile.release]
 opt-level = 3
